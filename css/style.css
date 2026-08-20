@@ -6,6 +6,20 @@
   font-family: "Bai Jamjuree", sans-serif;
 }
 
+h1, h2, h3 {
+  font-size: 1.8em;
+  text-align: center;
+  color: hsl(210, 10%, 33%);
+  font-weight: 600;
+}
+
+p {
+  font-size: 1.3em;
+  text-align: center;
+  line-height: 1.3;
+  color: hsl(201, 11%, 66%);
+}
+
 .container {
   width: 100vw;
   height: 100vh;
@@ -14,38 +28,45 @@
   background-image: url("../images/bg-header-desktop.png");
   background-repeat: no-repeat;
   background-size: cover;
+}
+.container--header--content {
   display: flex;
   flex-flow: column wrap;
   justify-content: center;
   align-items: center;
   gap: 1.3rem;
   padding: 1.3rem;
-  border-bottom: 2px solid #000;
 }
-.container--header--img-logo {
+@media (min-width: 1024px) {
+  .container--header--content {
+    width: 70%;
+    margin: 0 auto;
+  }
+}
+.container--header--content--img-logo {
   width: 120px;
   height: 120px;
   object-fit: cover;
 }
-.container--header h1 {
-  font-size: 1.8rem;
-  text-align: center;
-  color: hsl(210, 10%, 33%);
-  font-weight: 600;
-}
-.container--header p {
+.container--header--content p {
   font-size: 1.3rem;
   text-align: center;
   line-height: 1.3;
   color: hsl(201, 11%, 66%);
 }
-.container--header--btns {
+.container--header--content--btns {
   width: 100%;
   display: flex;
   flex-flow: column nowrap;
   gap: 1.3rem;
 }
-.container--header--btns .btn {
+@media (min-width: 1024px) {
+  .container--header--content--btns {
+    flex-flow: row nowrap;
+    justify-content: center;
+  }
+}
+.container--header--content--btns .btn {
   display: block;
   text-decoration: none;
   text-align: center;
@@ -55,13 +76,75 @@
   color: white;
   font-weight: 600;
 }
-.container--header--btns .btn-ios {
+@media (min-width: 1024px) {
+  .container--header--content--btns .btn {
+    flex: 0 0 30%;
+  }
+}
+.container--header--content--btns .btn-ios {
   background-color: hsl(171, 66%, 44%);
   box-shadow: 1px 3px rgb(10.472%, 51.128%, 45.0296%);
 }
-.container--header--btns .btn-mac {
+.container--header--content--btns .btn-mac {
   background-color: hsl(233, 100%, 69%);
   box-shadow: 1px 3px rgb(26.6%, 31.6633333333%, 70%);
+}
+.container--block-top {
+  margin-block: 1.3rem;
+  padding: 1.3rem;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--block-top {
+    width: 70%;
+    margin: 0 auto;
+  }
+}
+.container--features {
+  margin-block: 1.3rem;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--features {
+    flex-flow: row nowrap;
+    align-items: center;
+  }
+}
+.container--features img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+}
+@media (min-width: 1024px) {
+  .container--features img {
+    width: 40%;
+    height: 40%;
+  }
+}
+.container--features--itens {
+  width: 100%;
+}
+@media (min-width: 1024px) {
+  .container--features--itens {
+    width: 60%;
+    padding-inline: 3rem;
+  }
+}
+.container--features--itens--iten {
+  margin-block: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--features--itens--iten h3, .container--features--itens--iten p {
+    font-size: 1em;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
