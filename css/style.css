@@ -109,6 +109,7 @@ p {
   display: flex;
   flex-flow: column wrap;
   gap: 1.3rem;
+  padding: 1.3rem;
 }
 @media (min-width: 1024px) {
   .container--features {
@@ -145,6 +146,65 @@ p {
   .container--features--itens--iten h3, .container--features--itens--iten p {
     font-size: 1em;
   }
+}
+.container--clipboard {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 1.3rem;
+  margin-block: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--clipboard {
+    width: 70%;
+    margin: 0 auto;
+  }
+}
+.container--clipboard img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+}
+@media (min-width: 1024px) {
+  .container--clipboard img {
+    width: 40%;
+    height: 40%;
+  }
+}
+.container--workflow {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 1.3rem;
+  margin-block: 1.3rem;
+}
+.container--workflow--box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--workflow--box {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.container--workflow--box .iten {
+  flex: 0 0 28%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
 }
 
 /*# sourceMappingURL=style.css.map */

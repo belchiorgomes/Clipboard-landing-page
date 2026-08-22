@@ -133,6 +133,7 @@ p{
         display: flex;
         flex-flow: column wrap;
         gap: 1.3rem;
+        padding: 1.3rem;
 
         @include media('desktop'){
             flex-flow: row nowrap;
@@ -167,6 +168,67 @@ p{
                         font-size: 1em;
                     }
                 }
+            }
+        }
+    }
+
+    &--clipboard{
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1.3rem;
+        padding: 1.3rem;
+        margin-block: 1.3rem;
+
+        @include media('desktop'){
+            width: 70%;
+            margin: 0 auto;
+        }
+
+        img{
+            width: 90%;
+            height: 90%;
+            object-fit: cover;
+            margin: 0 auto;
+            display: block;
+
+            @include media('desktop'){
+                width: 40%;
+                height: 40%;
+            }
+        }
+    }
+
+    &--workflow{
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1.3rem;
+        padding: 1.3rem;
+        margin-block: 1.3rem;
+
+        &--box{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 1.3rem;
+
+            @include media('desktop'){
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .iten{
+                flex: 0 0 28%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 1.3rem;
             }
         }
     }
