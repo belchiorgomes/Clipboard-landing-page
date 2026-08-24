@@ -20,6 +20,16 @@ p {
   color: hsl(201, 11%, 66%);
 }
 
+.btn-ios {
+  background-color: hsl(171, 66%, 44%);
+  box-shadow: 1px 3px rgb(10.472%, 51.128%, 45.0296%);
+}
+
+.btn-mac {
+  background-color: hsl(233, 100%, 69%);
+  box-shadow: 1px 3px rgb(26.6%, 31.6633333333%, 70%);
+}
+
 .container {
   width: 100vw;
   height: 100vh;
@@ -205,6 +215,73 @@ p {
   justify-content: center;
   align-items: center;
   gap: 1.3rem;
+}
+.container--brands {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3.3rem;
+  margin-block: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--brands {
+    flex-direction: row;
+  }
+}
+.container--brands img {
+  width: 120px;
+  object-fit: cover;
+}
+.container--Clipboard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+  margin-block: 3.3rem;
+  padding: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--Clipboard {
+    width: 70%;
+    margin: 0 auto;
+  }
+}
+.container--Clipboard--btns {
+  width: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--Clipboard--btns {
+    flex-flow: row nowrap;
+    justify-content: center;
+  }
+}
+.container--Clipboard--btns .btn {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  flex: 0 1 100%;
+  padding: 1.3rem;
+  border-radius: 1.8rem;
+  color: white;
+  font-weight: 600;
+}
+@media (min-width: 1024px) {
+  .container--Clipboard--btns .btn {
+    flex: 0 0 30%;
+  }
+}
+.container--Clipboard--btns .btn-ios {
+  background-color: hsl(171, 66%, 44%);
+  box-shadow: 1px 3px rgb(10.472%, 51.128%, 45.0296%);
+}
+.container--Clipboard--btns .btn-mac {
+  background-color: hsl(233, 100%, 69%);
+  box-shadow: 1px 3px rgb(26.6%, 31.6633333333%, 70%);
 }
 
 /*# sourceMappingURL=style.css.map */
