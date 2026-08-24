@@ -312,4 +312,61 @@ p{
             }
         }
     }
+
+    &--footer{
+        background-color: mix(white, $Gray-500, 70%);
+        margin-block-start: 3rem;
+        padding: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2.3rem;
+
+        @include media('desktop'){
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
+
+        img{
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+        }
+
+        ul{
+            list-style-type: none;
+            display: flex;
+            flex-flow: column wrap;
+            gap: 1.3rem;
+
+            @include media('desktop'){
+                width: 40%;
+                flex-direction: row;
+            }
+
+            li a{
+                display: block;
+                text-decoration: none;
+                text-align: center;
+                color: $Gray-700;
+                transition: color .4s ease;
+
+                &:hover{
+                    color: $Green-500;
+                }
+            }
+        }
+
+        .icon{
+            display: flex;
+            gap: 2rem;
+
+            img{
+                width: 30px;
+                height: 30px;
+                color: coral;
+            }
+        }
+    }
 }

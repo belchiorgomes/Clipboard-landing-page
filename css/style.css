@@ -283,5 +283,57 @@ p {
   background-color: hsl(233, 100%, 69%);
   box-shadow: 1px 3px rgb(26.6%, 31.6633333333%, 70%);
 }
+.container--footer {
+  background-color: rgb(88.678%, 90.1366%, 90.922%);
+  margin-block-start: 3rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.3rem;
+}
+@media (min-width: 1024px) {
+  .container--footer {
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+}
+.container--footer img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+.container--footer ul {
+  list-style-type: none;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 1.3rem;
+}
+@media (min-width: 1024px) {
+  .container--footer ul {
+    width: 40%;
+    flex-direction: row;
+  }
+}
+.container--footer ul li a {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  color: hsl(210, 10%, 33%);
+  transition: color 0.4s ease;
+}
+.container--footer ul li a:hover {
+  color: hsl(171, 66%, 44%);
+}
+.container--footer .icon {
+  display: flex;
+  gap: 2rem;
+}
+.container--footer .icon img {
+  width: 30px;
+  height: 30px;
+  color: coral;
+}
 
 /*# sourceMappingURL=style.css.map */
